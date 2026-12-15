@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Fixes the top toolbar to the top of the editor within Kioku (`tashhhhhh/Kioku-fix-toolbar-to-editor`). Default branch: **`main`**.
+Fixes the top toolbar to the top of the editor within Kioku (`tash-agentic/Kioku-fix-toolbar-to-editor`). Default branch: **`main`**.
 
 ## Commands
 
