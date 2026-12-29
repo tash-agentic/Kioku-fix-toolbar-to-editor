@@ -17,8 +17,9 @@ Fixes the top toolbar to the top of the editor within Kioku (`tash-agentic/Kioku
 
 ## Git, Review & Verification Policy
 
-<!-- control-center:fragment id="git-and-review" version="5" -->
+<!-- control-center:fragment id="git-and-review" version="6" -->
 - **Branching**: Work on Conventional Branches (`feat/...`, `fix/...`, `chore/...`, or an exact user-supplied name).
+- **External workspaces on Windows**: When you need a workspace outside the main project folder, including a Git worktree, create a dedicated subfolder under `C:\worktrees` unless the user specifies another location. Keep the parent directory of the main project reserved for main projects.
 - **Merging**: **Never merge to the default branch until the user explicitly approves.** Local CLI merges use `git merge --no-ff` (never squash) with commit message `merge: <what landed>`, a short body, and a `Co-authored-by: tash-agentic <tash-agentic@users.noreply.github.com>` trailer. GitHub UI or `gh pr merge` merges are exempt from the trailer because GitHub composes the commit message.
 - **Verify live PR status before citing unmerged PRs**: Always check live GitHub state (`gh pr view <N> --json state,mergedAt` or `gh pr list --state open`, per the `verify-pr-status` skill) on the current turn before mentioning any PR as open, pending, or unmerged—users merge PRs between turns, so cached memory causes false "merge PR #X" prompts.
 - **PR merge vs. verify recommendation**: Whenever opening or reporting a PR, output **strictly one** decisive recommendation plus a 1-line why—preventing ambiguity over when extra verification is needed (aligned with `post-build-audit` Step 1):
